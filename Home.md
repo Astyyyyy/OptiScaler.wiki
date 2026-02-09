@@ -309,7 +309,7 @@ TEMPLATE FOR NEW ENTRIES
 | Finnish Cottage Simulator | ✔️ | | DLSS, FSR3.1, XeSS | FSR3.1 crashes without [Unreal Engine Tweaks](Unreal-Engine-Tweaks). Engine.ini must be created and also made read-only. use Non-Linear sRGB to fix flashing gfx with DLSS input | [1](https://github.com/user-attachments/assets/536337a6-847e-45c3-ae7c-b742b6b5d120)|
 | Firefighting Simulator: Ignite | ✔️ | | DLSS, FSR3 | | [1](https://github.com/user-attachments/assets/05bc7b8e-36eb-4cfc-9779-070898eae9f8) |
 | Firmament | ✔️ | | DLSS | | [1](https://github.com/user-attachments/assets/65cd4842-84bb-4393-809f-28dadf40f182)|
-| F.I.S.T.: Forged In Shadow Torch | ✔️ | |  DLSS | Copy files to `.\F.I.S.T. - Forged In Shadow Torch\ZingangGame\Binaries\Win64` | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
+| F.I.S.T.: Forged In Shadow Torch | ✔️ | |  DLSS | Copy files to F.I.S.T. - Forged In Shadow Torch ZingangGame Binaries Win64 | [1](https://github.com/user-attachments/assets/48c10f08-dd93-4886-8cc8-b4c924dfa4a0)|
 | Fishing : North Atlantic Edition | ✔️| | DLSS | | [1](https://github.com/user-attachments/assets/c913990b-4990-46ec-8710-7cc995681fda) [2](https://github.com/user-attachments/assets/80aa719d-30ef-4cd7-9116-daa33ed9b79d)|
 | Flipscapes | ✔️ | | FSR3.1 | FSR setting must be changed for Optisclaer to detect it FSR3.1 input. DLSS input is only detected if games is restarted after choosing DLSS | [1](https://github.com/user-attachments/assets/498f01b9-072f-4604-ba20-2f8f9ad16158)|
 | Flintlock: The Siege Of Dawn | ✔️ | |  DLSS, XeSS | Please Refer To [UE Tweaks](Unreal-Engine-Tweaks) | [1](https://github.com/user-attachments/assets/9dd9a8b0-1d5f-4219-ac0a-a96b50705e9d) |
